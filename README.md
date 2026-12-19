@@ -27,7 +27,7 @@ Switch effortlessly between powerful Groq models:
 
 ### Step 1: Clone the Repository  
 ```bash  
-git clone https://github.com/0Xuser100/End-To-End-Q-A-Chatbots-Gen-Ai-App-with-Groq-cloud.git  
+git clone https://github.com/mahmoud-abdelhamid-ai/End-To-End-Q-A-Chatbots-Gen-Ai-App-with-Groq-cloud.git  
 cd End-To-End-Q-A-Chatbots-Gen-Ai-App-with-Groq-cloud  
 ```  
 
@@ -105,7 +105,7 @@ This project was made possible by:
 For questions, feedback, or collaboration opportunities:  
 - **Name**: Mahmoud Abdelhamid  
 - **Email**: [mahmoudabdulhamid22@gmail.com](mailto:mahmoudabdulhamid22@gmail.com)  
-- **GitHub**: [https://github.com/0Xuser100](https://github.com/0Xuser100)  
+- **GitHub**: [https://github.com/mahmoud-abdelhamid-ai](https://github.com/mahmoud-abdelhamid-ai)  
 - **LinkedIn**: [https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)  
 
 ---  
